@@ -1,0 +1,13 @@
+﻿Mutation Site,# of Patients,Region,Prior SPI/Immune regulation evidence,Earliest Emergence Date (Lineage),Citations 
+S:371,9,Spike RBD,Related to RBD confirmation change,2022-01-20 (BA.1),"Liu et al 2025, shows immune escape"
+S:484,9,Spike RBD class 2,E484 substitutions are among the most repeatedly reported persistent-infection.,2021-04-23 (B.1.575),Harari et al. 2022 shows recurrent SPI-related escape mutations.
+S:446,8,Spike RBD class 3 ,G446 substitutions have been observed under antibody pressure.,2021-04-08 (B.1.526),"Ragonnet-Cronin et al, 2023, reported resistance to imdevimab in SPI"
+nsp9:35,7,ORF1ab nsp9,Observed before in persistent infection.,2022-03-04 (BA.1),Ruotolo et al. observed this in SPI.
+S:455,7,Spike RBD class 1 ,L455S/F is recognized as functionally important in Omicron/JN.1 evolution,2021-04-13 (B.1.1.7),Shi et al. shows JN.1-derived variants-related immune evasion
+S:346,7,Spike RBD class 3,R346 substitutions are repeatedly associated with antibody escape,2021-06-09 (B.1.637),Harari et al. 2022 shows recurrent SPI-related escape mutations.
+S:243,6,Spike NTD supersite ,A243/L242–244-type changes likely fit NTD supersite pattern.,2020-06-02 (B.1),McCarthy et al. 2021 shows immune escape
+S:144,6,Spike NTD supersite,Y144 deletion is a well-known NTD supersite / immune escape deletion,2020-05-19 (B.1),"McCarthy et al., 2021 shows immune escape"
+S:69,5,Spike NTD ΔH69/V70 region,ΔH69/V70 is a recurrent deletion region and has documented role ,2020-07-07 (B.1),Meng et al 2021 reported recurrence and  show immune evasion
+ORF8:121,5,ORF8 accessory protein,ORF8 loss-of-function may affect immune modulation,2020-07-11 (B.1),Zhang et al. 2021 shows immune evasion through MHC-I downregulation
+ORF7a:39,5,ORF7a accessory protein,ORF7a mutations/truncations may alter suppression of host immune responses.,2020-07-07 (B.1),"Nemudryi et al 2021, shows relevance to suppression of host immune response"
+ORF1a:114,5,Orf1ab nsp1,NSP1 mediates host translation shutoff and innate immune evasion,2020-07-07 (B.1),"Ghaleh et al 2022, shows immune evasion possibility"
